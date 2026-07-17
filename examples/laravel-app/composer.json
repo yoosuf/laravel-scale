@@ -1,0 +1,15 @@
+{
+  "name": "laravel-scale/example-app",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^10.0|^11.0|^12.0",
+    "laravel-scale/core": "^1.0",
+    "laravel-scale/query": "^1.0",
+    "laravel-scale/index": "^1.0",
+    "laravel-scale/cache": "^1.0",
+    "laravel-scale/monitor": "^1.0",
+    "laravel-scale/lifecycle": "^1.0",
+    "laravel-scale/report": "^1.0"
+  }
+}

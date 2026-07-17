@@ -1,0 +1,13 @@
+parameters:
+  level: 6
+  typeAliases:
+    DbBindings: 'array<int, mixed>'
+    DbQueryRows: 'array<int, mixed>'
+    DbIndexRows: 'array<int, object>'
+    DbTableNames: 'array<int, string>'
+    DbStats: 'array<string, int>'
+  paths:
+    - packages
+    - Tests
+  excludePaths:
+    - */vendor/*

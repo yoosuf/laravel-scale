@@ -1,0 +1,23 @@
+{
+  "name": "laravel-scale/report",
+  "description": "Reporting engine for Laravel Scale outputs.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "laravel-scale/core": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "LaravelScale\\Report\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LaravelScale\\Report\\ReportServiceProvider"
+      ]
+    }
+  }
+}

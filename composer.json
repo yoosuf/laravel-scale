@@ -1,0 +1,66 @@
+{
+  "name": "yoosuf/laravel-scale",
+  "description": "Monorepo workspace for Laravel Scale performance and scalability packages.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0|^10.0",
+    "pestphp/pest": "^2.0|^3.0",
+    "phpstan/phpstan": "^1.11",
+    "friendsofphp/php-cs-fixer": "^3.66",
+    "phpunit/phpunit": "^10.5|^11.0"
+  },
+  "repositories": [
+    {"type": "path", "url": "packages/core", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/database", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/query", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/index", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/cache", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/lifecycle", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/monitor", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/report", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/debugbar", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/telescope", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/pulse", "options": {"symlink": true}},
+    {"type": "path", "url": "packages/opentelemetry", "options": {"symlink": true}}
+  ],
+  "scripts": {
+    "test": "vendor/bin/pest",
+    "analyse": "vendor/bin/phpstan analyse",
+    "cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+    "cs:fix": "vendor/bin/php-cs-fixer fix"
+  },
+  "autoload": {
+    "psr-4": {
+      "LaravelScale\\": "packages/core/src/",
+      "LaravelScale\\Core\\": "packages/core/src/",
+      "LaravelScale\\Database\\": "packages/database/src/",
+      "LaravelScale\\Query\\": "packages/query/src/",
+      "LaravelScale\\Index\\": "packages/index/src/",
+      "LaravelScale\\Cache\\": "packages/cache/src/",
+      "LaravelScale\\Lifecycle\\": "packages/lifecycle/src/",
+      "LaravelScale\\Monitor\\": "packages/monitor/src/",
+      "LaravelScale\\Report\\": "packages/report/src/",
+      "LaravelScale\\Debugbar\\": "packages/debugbar/src/",
+      "LaravelScale\\Telescope\\": "packages/telescope/src/",
+      "LaravelScale\\Pulse\\": "packages/pulse/src/",
+      "LaravelScale\\OpenTelemetry\\": "packages/opentelemetry/src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "LaravelScale\\Tests\\": "Tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

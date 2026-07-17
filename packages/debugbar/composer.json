@@ -1,0 +1,26 @@
+{
+  "name": "laravel-scale/debugbar",
+  "description": "Optional Laravel Debugbar collector integration for Laravel Scale.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "laravel-scale/core": "^1.0"
+  },
+  "suggest": {
+    "barryvdh/laravel-debugbar": "Required to display Laravel Scale collector"
+  },
+  "autoload": {
+    "psr-4": {
+      "LaravelScale\\Debugbar\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LaravelScale\\Debugbar\\DebugbarServiceProvider"
+      ]
+    }
+  }
+}

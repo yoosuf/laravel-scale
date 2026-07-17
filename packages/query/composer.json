@@ -1,0 +1,25 @@
+{
+  "name": "laravel-scale/query",
+  "description": "Query intelligence for Laravel Scale including slow query, duplicate, and N+1 detection.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/database": "^10.0|^11.0|^12.0",
+    "illuminate/events": "^10.0|^11.0|^12.0",
+    "laravel-scale/core": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "LaravelScale\\Query\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LaravelScale\\Query\\QueryServiceProvider"
+      ]
+    }
+  }
+}
