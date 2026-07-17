@@ -30,6 +30,11 @@ Laravel Scale is a production-focused, modular package suite for Laravel applica
 
 ## Installation
 
+Prerequisites:
+
+- PHP 8.2+
+- Laravel 10, 11, or 12
+
 ```bash
 composer require laravel-scale/core laravel-scale/query laravel-scale/index laravel-scale/cache laravel-scale/monitor
 ```
@@ -39,6 +44,30 @@ Publish configuration:
 ```bash
 php artisan vendor:publish --tag=scale-config
 ```
+
+Run a quick health check:
+
+```bash
+php artisan scale:doctor
+php artisan scale:health
+```
+
+Local monorepo installation (verified in this workspace root project):
+
+```bash
+composer config repositories.laravel-scale path "packages/yoosuf/laravel-scale/packages/*"
+composer require "laravel-scale/core:dev-main as 1.0.99" "laravel-scale/query:dev-main as 1.0.99" "laravel-scale/index:dev-main as 1.0.99" "laravel-scale/cache:dev-main as 1.0.99" "laravel-scale/monitor:dev-main as 1.0.99"
+```
+
+If your app currently runs on PHP 8.1 during local development, install with:
+
+```bash
+composer require "laravel-scale/core:dev-main as 1.0.99" "laravel-scale/query:dev-main as 1.0.99" "laravel-scale/index:dev-main as 1.0.99" "laravel-scale/cache:dev-main as 1.0.99" "laravel-scale/monitor:dev-main as 1.0.99" --ignore-platform-req=php
+```
+
+Use `--ignore-platform-req=php` for local dev only. Recommended setup is PHP 8.2+.
+
+For a step-by-step setup guide, see `docs/getting-started.md`.
 
 ## Configuration
 
