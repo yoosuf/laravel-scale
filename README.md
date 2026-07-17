@@ -35,9 +35,30 @@ Prerequisites:
 - PHP 8.2+
 - Laravel 10, 11, or 12
 
+Primary Packagist package (this repository):
+
+```bash
+composer create-project yoosuf/laravel-scale
+```
+
+Install from source packages in an existing Laravel app:
+
+```bash
+composer config repositories.laravel-scale vcs "https://github.com/yoosuf/laravel-scale"
+composer require "laravel-scale/core:dev-main as 1.0.99" "laravel-scale/query:dev-main as 1.0.99" "laravel-scale/index:dev-main as 1.0.99" "laravel-scale/cache:dev-main as 1.0.99" "laravel-scale/monitor:dev-main as 1.0.99"
+```
+
+When `laravel-scale/*` packages are published on Packagist, you can install them directly:
+
 ```bash
 composer require laravel-scale/core laravel-scale/query laravel-scale/index laravel-scale/cache laravel-scale/monitor
 ```
+
+### Package Names vs PHP Namespace
+
+- Composer package on Packagist: `yoosuf/laravel-scale`
+- Module package names: `laravel-scale/*`
+- PHP namespace used by the code: `LaravelScale\\...`
 
 Publish configuration:
 
@@ -50,13 +71,6 @@ Run a quick health check:
 ```bash
 php artisan scale:doctor
 php artisan scale:health
-```
-
-Local monorepo installation (verified in this workspace root project):
-
-```bash
-composer config repositories.laravel-scale path "packages/yoosuf/laravel-scale/packages/*"
-composer require "laravel-scale/core:dev-main as 1.0.99" "laravel-scale/query:dev-main as 1.0.99" "laravel-scale/index:dev-main as 1.0.99" "laravel-scale/cache:dev-main as 1.0.99" "laravel-scale/monitor:dev-main as 1.0.99"
 ```
 
 If your app currently runs on PHP 8.1 during local development, install with:

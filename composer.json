@@ -1,5 +1,6 @@
 {
   "name": "yoosuf/laravel-scale",
+  "version": "1.0.2",
   "description": "Monorepo workspace for Laravel Scale performance and scalability packages.",
   "type": "project",
   "license": "MIT",
